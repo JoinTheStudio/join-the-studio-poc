@@ -1,0 +1,7 @@
+import Image from "next/image";
+import Link from "next/link";
+import type { artists, disciplines, workshops } from "@/data/content";
+type Artist = (typeof artists)[number]; type Discipline=(typeof disciplines)[number]; type Workshop=(typeof workshops)[number];
+export function ArtistCard({artist}:{artist:Artist}){return <article className="card artist-card"><Image src={artist.image} alt="" width={500} height={500}/><div className="card-body"><h3>{artist.name}</h3><p className="muted">{artist.discipline} · {artist.location}</p><p>{artist.bio}</p><div className="tags">{artist.tags.map(t=><span key={t}>{t}</span>)}</div><Link className="text-link" href={`/artists/${artist.slug}`}>View profile →</Link></div></article>}
+export function DisciplineCard({discipline}:{discipline:Discipline}){return <article className="card image-card"><Image src={discipline.image} alt="" width={700} height={500}/><div className="card-body"><h3>{discipline.name}</h3><p>{discipline.blurb}</p><Link className="text-link" href={`/disciplines/${discipline.slug}`}>Explore {discipline.name.toLowerCase()} →</Link></div></article>}
+export function WorkshopCard({workshop}:{workshop:Workshop}){return <article className="card image-card"><Image src={workshop.image} alt="" width={700} height={500}/><div className="card-body"><div className="eyebrow">{workshop.theme}</div><h3>{workshop.title}</h3><p>{workshop.summary}</p><p className="muted">{workshop.duration} · {workshop.group}</p><Link className="text-link" href={`/workshops/${workshop.slug}`}>View workshop →</Link></div></article>}

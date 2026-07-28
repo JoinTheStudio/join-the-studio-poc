@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { Logo } from "./Logo";
+export function Footer(){return <footer className="footer"><div className="shell footer-grid"><div><Logo/><p>Reconnecting people with their creative spark.</p></div><div><h4>Explore</h4><Link href="/disciplines">Disciplines</Link><Link href="/workshops">Workshops</Link><Link href="/artists">Artists</Link></div><div><h4>Join us</h4><Link href="/for-companies">For companies</Link><Link href="/for-artists">For artists</Link><Link href="/register">Register</Link></div><div><h4>Company</h4><Link href="/about">About</Link><Link href="/faq">FAQ</Link><Link href="/contact">Contact</Link></div></div><div className="shell footer-bottom">© 2026 Join The Studio. Proof of concept.</div></footer>}

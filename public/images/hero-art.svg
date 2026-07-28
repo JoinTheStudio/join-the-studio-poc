@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+<rect width="900" height="700" fill="#eadfca"/><rect x="70" y="80" width="760" height="520" rx="28" fill="#f8f1e4"/>
+<circle cx="450" cy="290" r="110" fill="#ff7f88"/><path d="M340 290c80-140 170-145 240 0-70 130-165 145-240 0z" fill="#6f5caf" opacity=".9"/>
+<circle cx="280" cy="380" r="80" fill="#ffd13f"/><circle cx="620" cy="390" r="90" fill="#6f5caf"/>
+<path d="M120 545c120-100 220-100 330 0 110-120 220-110 330 0" stroke="#201a34" stroke-width="26" fill="none" stroke-linecap="round"/>
+<text x="450" y="650" text-anchor="middle" font-family="Georgia" font-size="38" fill="#201a34">Creative connection starts here</text>
+</svg>

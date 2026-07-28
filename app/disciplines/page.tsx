@@ -1,0 +1,2 @@
+import {disciplines} from "@/data/content";import {DisciplineCard} from "@/components/Cards";import {PageHero,CTA} from "@/components/UI";
+export default function Page(){return <><PageHero eyebrow="Creative disciplines" title="Different ways to make, connect and flourish." text="Explore workshop disciplines suitable for corporate wellbeing, team connection and inclusive creative experiences."/><section className="section"><div className="shell grid grid-3">{disciplines.map(d=><DisciplineCard key={d.slug} discipline={d}/>)}</div></section><CTA/></>}

@@ -1,0 +1,2 @@
+import {artists} from "@/data/content";import {ArtistCard} from "@/components/Cards";import {PageHero,CTA} from "@/components/UI";
+export default function Page(){return <><PageHero eyebrow="Featured makers" title="Meet artists who love helping others create." text="These proof-of-concept profiles demonstrate the structured public artist directory."/><section className="section"><div className="shell grid grid-4">{artists.map(a=><ArtistCard key={a.slug} artist={a}/>)}</div></section><CTA/></>}
